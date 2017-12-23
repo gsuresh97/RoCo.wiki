@@ -4,7 +4,8 @@ To install the RoCo Interface, git clone this repository.
 To start the server locally, cd into the interface_roco folder. Now, execute
 ```
 python manaage.py runserver
-``` on the command line.
+``` 
+on the command line.
 Now on your browser, visit localhost:8000/new to open the interface.
 
 We provide interfaces to design for each of the three subsystems of your robots.
