@@ -2,7 +2,7 @@ To open this interface, start the server, go to locahost:8000/new, click the + b
 
 You should see the following screen.
 ```
-INSERT PICTURE
+INSERT PICTURE 1
 ```
 Here, the green Block on the workspace will be your container component. All the modules you wish to add to your robot will be dragged in to the container component from the toolbar on the left. The container component is used to created a new module using preexisting modules. You can add more outputs to the component by clicking the cog on the top left of the block and dragging the block labelled "output" from the left, and snapping it under the block labelled "component" on the right. To add more inputs, look at the description for category 4.
 
